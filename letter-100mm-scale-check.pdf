@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en) >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612.00000 792.00000] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 424 >>
+stream
+1.13386 w
+164.26772 281.76378 m
+447.73228 281.76378 l
+447.73228 565.22835 l
+164.26772 565.22835 l
+h S
+BT /F1 12 Tf 164.26772 636.09449 Td (Print scale check - US Letter) Tj ET
+BT /F1 12 Tf 164.26772 613.41732 Td (Use Actual Size \(100%\) and one page per sheet.) Tj ET
+BT /F1 12 Tf 164.26772 420.66142 Td (100 mm x 100 mm) Tj ET
+BT /F1 12 Tf 164.26772 239.24409 Td (Measure between the centers of the opposite lines.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000069 00000 n 
+0000000126 00000 n 
+0000000264 00000 n 
+0000000334 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+808
+%%EOF
